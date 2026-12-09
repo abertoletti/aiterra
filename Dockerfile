@@ -1,4 +1,4 @@
-FROM node:22.23.5-alpine
+FROM node:26.13.1-alpine
 WORKDIR /app
 COPY package.json ./
 COPY src ./src

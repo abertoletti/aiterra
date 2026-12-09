@@ -18,7 +18,7 @@ Read-only inspection: `node src/inspect-pilot.js .data/<run>`.
 
 ## Requirements
 
-- Node.js 22 or newer.
+- The Node.js version pinned in `.node-version`.
 - An Azure Foundry deployment with a working Chat Completions target URI.
 - The deployment name or model identifier expected in the request body.
 - An API key or Azure ML endpoint token.
