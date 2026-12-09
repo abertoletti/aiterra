@@ -9,7 +9,7 @@ Release 0 is a small server-authoritative simulation, an HTTP/SSE boundary, a st
 
 ## Decision
 
-- Use Node.js 22 as the canonical container runtime.
+- Use the Node.js version pinned in `.node-version` as the canonical container runtime.
 - Keep the source as modern JavaScript ECMAScript modules for Release 0.
 - Use built-in `node:http`, `EventEmitter`, and `node:test` while the protocol surface remains small.
 - Keep domain code independent from HTTP and filesystem adapters.
