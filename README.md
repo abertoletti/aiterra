@@ -6,7 +6,7 @@ The repository proves co-presence, server-authoritative actions, deterministic r
 
 ## Run it
 
-Requirements: Node.js 22 or newer. There are no runtime dependencies.
+Use mise with the Node.js version in `.node-version`. The Docker base tag mirrors that pin. There are no runtime dependencies.
 
 ```bash
 npm test
